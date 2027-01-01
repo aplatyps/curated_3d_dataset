@@ -1,0 +1,16 @@
+--2024-10-16 09:55:30--  https://github.com/choxi/generative-experiments/blob/b7250837fa589f6cbfa071aa967c50a53b2490bc/models/photon-wave.glb
+Resolving github.com (github.com)... 20.205.243.166
+Connecting to github.com (github.com)|20.205.243.166|:443... connected.
+HTTP request sent, awaiting response... 200 OK
+Length: unspecified [text/html]
+Saving to: ‘./glbs/models/photon-wave.glb’
+
+     0K .......... .......... .......... .......... .......... 58.3M
+    50K .......... .......... .......... .......... .......... 56.6M
+   100K .......... .......... .......... .......... .......... 55.5M
+   150K .......... .......... .......... .......... ..........  207M
+   200K .......... .......... .......... .......... ..........  400M
+   250K .......... .......... .......... .......... .           247M=0.003s
+
+2024-10-16 09:58:14 (91.8 MB/s) - ‘./glbs/models/photon-wave.glb’ saved [298532]
+

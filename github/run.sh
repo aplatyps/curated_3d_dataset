@@ -1,0 +1,1 @@
+python ./download_gobjaverse_alignment.py --json_path glb_map.json --save_dir ./glbs
